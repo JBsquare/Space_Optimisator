@@ -1,0 +1,12 @@
+build/
+dist/
+release/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+test-results/
+_to_delete/
+__pycache__/
+out/

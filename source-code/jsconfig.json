@@ -1,0 +1,26 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "typeRoots": ["./vendor/@types"],
+    "types": [],
+    "baseUrl": ".",
+    "paths": {
+      "lit": ["vendor/lit/index.d.ts"],
+      "lit/*": ["vendor/lit/*"],
+      "lit-html": ["vendor/lit-html/lit-html.d.ts"],
+      "lit-html/*": ["vendor/lit-html/*"],
+      "lit-element/*": ["vendor/lit-element/*"],
+      "@lit/reactive-element": ["vendor/@lit/reactive-element/reactive-element.d.ts"],
+      "@lit/reactive-element/*": ["vendor/@lit/reactive-element/*"]
+    },
+    "allowJs": true,
+    "checkJs": true,
+    "noEmit": true,
+    "skipLibCheck": true,
+    "strict": false
+  },
+  "include": ["src"]
+}
